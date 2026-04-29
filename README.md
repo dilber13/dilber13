@@ -10,7 +10,7 @@
 ## 🌟 About Me
 
 I am a disciplined, solution-oriented and continuously improving **Junior Full Stack Developer**
-with professional experience in **.NET Core / .NET 5+**, **Angular (7–15)** and **PostgreSQL**.
+with professional experience in **.NET Core / .NET 5+**, **Angular** and **PostgreSQL**.
 
 At **OdakGIS Yazılım**, I actively contributed to large-scale enterprise projects such as
 AYGM, DEKA, Aras Elektrik and Aydem Energy **Expropriation & Land Management Systems**.
@@ -49,7 +49,7 @@ I focus on clean code, modular architecture, maintainability, performance and UI
 > I work on full stack enterprise systems rather than focusing on a single programming language.
 
 ### Frontend
-- Angular (7–15)
+- Angular 
 - TypeScript, JavaScript
 - HTML, CSS, SCSS
 - Reactive Forms & Router-based architecture
